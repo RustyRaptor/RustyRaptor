@@ -59,17 +59,17 @@ instead of chatbots.
 ## Things worth a look
 
 Picked for being finished, not just started: each has a licence, real documentation and either tests or packaging.
-Four were written by hand over weeks or months; the other two were built with an agent and are here because they
-actually ship — packaging, tests and a release, not a demo.
+Three were written by hand over months; the other three lean on an agent and are here because they are finished —
+licences, docs, tests, packaging, a systemd unit or a release, not a demo.
 
 | Project | State | What it does |
 | --- | --- | --- |
 | **[animal-locator-drone](https://github.com/RustyRaptor/animal-locator-drone)** | TypeScript and Python across four services, MIT, ~190 commits by me, PR-reviewed | Autonomous drone system for finding a lost dog: PX4 guidance, YOLO detection, and a Vue app for the search. This repo is the hub; the code is in the [organisation](https://github.com/animal-locator-drone) |
 | **[deckhud](https://github.com/RustyRaptor/deckhud)** | Go, MIT, tests, Flatpak and AppImage packaging | Transparent Steam Input HUD for the Steam Deck: radial menus, key chords and layer cheat sheets |
-| **[blog](https://github.com/RustyRaptor/blog)** | Astro, MIT, Dockerfile and compose, live site | My blog, with the small interactive nonsense that makes a personal site worth reading |
 | **[mealman](https://github.com/RustyRaptor/mealman)** | Python, Unlicense, 36 commits over four months | Calorie counting from a plain CSV, with a PyQt front end bolted on when the terminal was not enough |
 | **[CEH-Study-Notes](https://github.com/RustyRaptor/CEH-Study-Notes)** | LaTeX, MIT, five months of notes | A book's worth of CEH v13 and Security+ notes, kept in TeX because I wanted them printable |
 | **[deckrotate](https://github.com/RustyRaptor/deckrotate)** | Go, MIT, 12 test files, v0.2.0 | Auto-rotate, tap-to-rotate, rotation lock and a tray applet for the Steam Deck |
+| **[konsole_daynight](https://github.com/RustyRaptor/konsole_daynight)** | Python, MIT, systemd user unit, uv-managed | Daemon that switches Konsole's colour profile when Plasma flips between dark and light mode |
 
 <sub>Other repos worth a glance, complete but less interesting:
 [doge_cogs](https://github.com/RustyRaptor/doge_cogs),
