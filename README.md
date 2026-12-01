@@ -58,21 +58,23 @@ instead of chatbots.
 
 ## Things worth a look
 
-Picked for being finished, not just started: each of these has a licence, real documentation and either tests or
-packaging. Two of them predate the era of letting a model write the code, and one is a year of incremental work.
+Picked for being finished, not just started: each has a licence, real documentation and either tests or packaging.
+Three of the six predate the era of letting a model write the code, and one is sixteen months of incremental work.
 
 | Project | State | What it does |
 | --- | --- | --- |
+| **[animal-locator-drone](https://github.com/RustyRaptor/animal-locator-drone)** | TypeScript and Python across four services, MIT, ~190 commits by me, PR-reviewed | Autonomous drone system for finding a lost dog: PX4 guidance, YOLO detection, and a Vue app for the search. This repo is the hub; the code is in the [organisation](https://github.com/animal-locator-drone) |
 | **[doge_cogs](https://github.com/RustyRaptor/doge_cogs)** | Python, MIT, 41 test modules, 16 months of history | Cogs for a RedBot Discord bot: media requests, MusicBrainz matching, caching, cost control |
 | **[deckhud](https://github.com/RustyRaptor/deckhud)** | Go, MIT, tests, Flatpak and AppImage packaging | Transparent Steam Input HUD for the Steam Deck: radial menus, key chords and layer cheat sheets |
 | **[blog](https://github.com/RustyRaptor/blog)** | Astro, MIT, Dockerfile and compose, live site | My blog, with the small interactive nonsense that makes a personal site worth reading |
 | **[mealman](https://github.com/RustyRaptor/mealman)** | Python, Unlicense, 36 commits over four months | Calorie counting from a plain CSV, with a PyQt front end bolted on when the terminal was not enough |
 | **[CEH-Study-Notes](https://github.com/RustyRaptor/CEH-Study-Notes)** | LaTeX, MIT, five months of notes | A book's worth of CEH v13 and Security+ notes, kept in TeX because I wanted them printable |
-| **[deckrotate](https://github.com/RustyRaptor/deckrotate)** | Go, MIT, tests, v0.2.0 | Auto-rotate, tap-to-rotate, rotation lock and a tray applet for the Steam Deck |
 
-<sub>Smaller experiments, kept for the idea rather than the completeness: [searxng-cli](https://github.com/RustyRaptor/searxng-cli),
-[pi-verify-on-write](https://github.com/RustyRaptor/pi-verify-on-write),
+<sub>Other repos worth a glance, complete but less interesting:
+[deckrotate](https://github.com/RustyRaptor/deckrotate),
+[searxng-cli](https://github.com/RustyRaptor/searxng-cli),
 [konsole_daynight](https://github.com/RustyRaptor/konsole_daynight),
+[pi-verify-on-write](https://github.com/RustyRaptor/pi-verify-on-write),
 [dystopian_captcha](https://github.com/RustyRaptor/dystopian_captcha).</sub>
 
 ---
