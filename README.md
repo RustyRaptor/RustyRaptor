@@ -69,9 +69,10 @@ licences, docs, tests, packaging, a systemd unit or a release, not a demo.
 | **[mealman](https://github.com/RustyRaptor/mealman)** | Python, Unlicense, 36 commits over four months | Calorie counting from a plain CSV, with a PyQt front end bolted on when the terminal was not enough |
 | **[compilers](https://github.com/RustyRaptor/compilers)** | C, Unlicense, 167 files, 33 commits over eight months | A compiler for DECAF built stage by stage: Flex lexer, Bison parser, AST and symbol table, MIPS code generation |
 | **[deckrotate](https://github.com/RustyRaptor/deckrotate)** | Go, MIT, 12 test files, v0.2.0 | Auto-rotate, tap-to-rotate, rotation lock and a tray applet for the Steam Deck |
-| **[konsole_daynight](https://github.com/RustyRaptor/konsole_daynight)** | Python, MIT, systemd user unit, uv-managed | Daemon that switches Konsole's colour profile when Plasma flips between dark and light mode |
+| **[parallel-programming](https://github.com/RustyRaptor/parallel-programming)** | C and Java, Unlicense, 152 files, 100 commits over two years | Threads, semaphores, OpenMP, MPI and CUDA, with the lab reports and measurements kept beside the code |
 
 <sub>Other repos worth a glance, complete but less interesting:
+[konsole_daynight](https://github.com/RustyRaptor/konsole_daynight),
 [CEH-Study-Notes](https://github.com/RustyRaptor/CEH-Study-Notes),
 [doge_cogs](https://github.com/RustyRaptor/doge_cogs),
 [searxng-cli](https://github.com/RustyRaptor/searxng-cli),
