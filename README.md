@@ -74,7 +74,6 @@ licences, docs, tests, packaging, a systemd unit or a release, not a demo.
 <sub>Other repos worth a glance, complete but less interesting:
 [doge_cogs](https://github.com/RustyRaptor/doge_cogs),
 [searxng-cli](https://github.com/RustyRaptor/searxng-cli),
-[konsole_daynight](https://github.com/RustyRaptor/konsole_daynight),
 [pi-verify-on-write](https://github.com/RustyRaptor/pi-verify-on-write),
 [dystopian_captcha](https://github.com/RustyRaptor/dystopian_captcha).</sub>
 
