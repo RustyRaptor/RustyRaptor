@@ -67,11 +67,12 @@ licences, docs, tests, packaging, a systemd unit or a release, not a demo.
 | **[animal-locator-drone](https://github.com/RustyRaptor/animal-locator-drone)** | TypeScript and Python across four services, MIT, ~190 commits by me, PR-reviewed | Autonomous drone system for finding a lost dog: PX4 guidance, YOLO detection, and a Vue app for the search. This repo is the hub; the code is in the [organisation](https://github.com/animal-locator-drone) |
 | **[deckhud](https://github.com/RustyRaptor/deckhud)** | Go, MIT, tests, Flatpak and AppImage packaging | Transparent Steam Input HUD for the Steam Deck: radial menus, key chords and layer cheat sheets |
 | **[mealman](https://github.com/RustyRaptor/mealman)** | Python, Unlicense, 36 commits over four months | Calorie counting from a plain CSV, with a PyQt front end bolted on when the terminal was not enough |
-| **[CEH-Study-Notes](https://github.com/RustyRaptor/CEH-Study-Notes)** | LaTeX, MIT, five months of notes | A book's worth of CEH v13 and Security+ notes, kept in TeX because I wanted them printable |
+| **[compilers](https://github.com/RustyRaptor/compilers)** | C, Unlicense, 167 files, 33 commits over eight months | A compiler for DECAF built stage by stage: Flex lexer, Bison parser, AST and symbol table, MIPS code generation |
 | **[deckrotate](https://github.com/RustyRaptor/deckrotate)** | Go, MIT, 12 test files, v0.2.0 | Auto-rotate, tap-to-rotate, rotation lock and a tray applet for the Steam Deck |
 | **[konsole_daynight](https://github.com/RustyRaptor/konsole_daynight)** | Python, MIT, systemd user unit, uv-managed | Daemon that switches Konsole's colour profile when Plasma flips between dark and light mode |
 
 <sub>Other repos worth a glance, complete but less interesting:
+[CEH-Study-Notes](https://github.com/RustyRaptor/CEH-Study-Notes),
 [doge_cogs](https://github.com/RustyRaptor/doge_cogs),
 [searxng-cli](https://github.com/RustyRaptor/searxng-cli),
 [pi-verify-on-write](https://github.com/RustyRaptor/pi-verify-on-write),
